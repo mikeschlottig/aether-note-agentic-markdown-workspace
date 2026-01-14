@@ -1,6 +1,6 @@
 # Cloudflare AI Chat Agent Template
 
-[![[cloudflarebutton]]](https://developers.cloudflare.com/workers/)
+[![[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mikeschlottig/aether-note-agentic-markdown-workspace)]](https://developers.cloudflare.com/workers/)
 
 A production-ready full-stack chat application built on Cloudflare Workers. Features persistent multi-session conversations powered by Durable Objects, AI integration via Cloudflare AI Gateway (Gemini models), tool calling (web search, weather, extensible MCP tools), real-time streaming responses, and a modern React frontend with shadcn/ui.
 
@@ -133,7 +133,7 @@ bun run deploy   # Deploy to Cloudflare
    ```
 3. Your app will be live at `https://{your-worker}.{account}.workers.dev`
 
-**[cloudflarebutton]**
+**[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mikeschlottig/aether-note-agentic-markdown-workspace)**
 
 ### Custom Domain
 
